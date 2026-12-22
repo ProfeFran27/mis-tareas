@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis Tareas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <h1>Mis Tareas</h1>
+      <p id="date-display" class="date-text"></p>
+    </header>
+
+    <form id="task-form" class="input-group">
+      <input 
+        type="text" 
+        id="task-input" 
+        placeholder="¿Qué necesitas hacer hoy?" 
+        autocomplete="off" 
+        required
+      >
+      <button type="submit" id="add-btn">Añadir</button>
+    </form>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">Todas</button>
+      <button class="filter-btn" data-filter="pending">Pendientes</button>
+      <button class="filter-btn" data-filter="completed">Completadas</button>
+    </div>
+
+    <ul id="task-list" class="task-list"></ul>
+
+    <div class="footer">
+      <span id="pending-count">0 tareas pendientes</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
